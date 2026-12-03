@@ -24,7 +24,7 @@
     "@googleapis/drive": "^26.0.2",
     "@napi-rs/keyring": "^2.1.0",
     "commander": "^15.0.0",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.0",
     "docx": "^9.9.0",
     "google-auth-library": "^11.2.0",
     "mdast-util-to-string": "^4.0.0",
